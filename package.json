@@ -1,0 +1,14 @@
+{
+  "name": "api-inventario-videojuegos",
+  "version": "1.0.0",
+  "description": "API REST de inventario de videojuegos (CRUD + OpenAPI 3.0)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "simular": "node scripts/simular.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
